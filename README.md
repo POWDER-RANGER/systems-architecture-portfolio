@@ -4,14 +4,7 @@
 
 ### Curtis Charles Farrar — Master Systems Architect
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=18&weight=700&color=00FF88&center=true&vCenter=true&multiline=true&width=900&height=100&lines=43+Production-Grade+Repositories+%C2%B7+10%2B+Languages;AI+Orchestration+%C2%B7+Adversarial+Security+%C2%B7+Distributed+Networking;Civic+Intelligence+%C2%B7+Zero-Trust+Infrastructure+%C2%B7+Embedded+Systems;Every+Line+Encrypted+%C2%B7+Every+System+Auditable+%C2%B7+Every+Architecture+Battle-Tested)](https://git.io/typing-svg)
-
----
-
-[![Repos](https://img.shields.io/badge/Public%20Repos-43+-00FF88?style=for-the-badge&logo=github&labelColor=0D1117)]()
-[![Languages](https://img.shields.io/badge/Languages-10%2B-00FF88?style=for-the-badge&logo=codepen&labelColor=0D1117)]()
-[![Profile](https://img.shields.io/badge/Grade-A%2B-00FF88?style=for-the-badge&logo=acclaim&labelColor=0D1117)]()
-[![Security](https://img.shields.io/badge/Posture-Zero--Trust-FF6B6B?style=for-the-badge&logo=shield&labelColor=0D1117)]()
+Explore the [project directory](https://powder-ranger.github.io/pages.html). The [portfolio audit](https://github.com/POWDER-RANGER/systems-architecture-portfolio/issues/1) tracks project ownership, release evidence, and navigation.
 
 </div>
 
